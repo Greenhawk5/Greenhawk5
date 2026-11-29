@@ -241,9 +241,9 @@ Exploring:
 
 <!-- QUOTE_START -->
 
-> "To wake up every day with a whisper of a dream and then put pen to paper to make it a reality"
+> "Read not only between the lines, but also what is not written."
 
-> — Samuel Colbran
+> — Vijay Kedia
 
 <!-- QUOTE_END -->
 
