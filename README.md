@@ -241,7 +241,7 @@ Exploring:
 
 <!-- QUOTE_START -->
 
-> "If the management has not performed well in their bad times in the past, chances are they will not perform well in their good times in the future too."
+> "When we are right, we earn. When we are wrong, we learn."
 
 > — Vijay Kedia
 
