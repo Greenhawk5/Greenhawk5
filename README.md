@@ -241,9 +241,9 @@ Exploring:
 
 <!-- QUOTE_START -->
 
-> "When we are right, we earn. When we are wrong, we learn."
+> "Laissez faire laissez passer."
 
-> — Vijay Kedia
+> — François Quesnay
 
 <!-- QUOTE_END -->
 
