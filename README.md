@@ -241,9 +241,9 @@ Exploring:
 
 <!-- QUOTE_START -->
 
-> "Laissez faire laissez passer."
+> "Let us all smile at each other for a smile is the beginning of love."
 
-> — François Quesnay
+> — Mother Teresa
 
 <!-- QUOTE_END -->
 
