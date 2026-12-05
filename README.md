@@ -241,9 +241,9 @@ Exploring:
 
 <!-- QUOTE_START -->
 
-> "Passion without purpose leads to frustration.Purpose without passion leads to procrastination.Passion with purpose leads to success."
+> "In the middle of all the ordinary--something extraordinary shows up."
 
-> — Valerie J. Lewis Coleman
+> — KariAnne Wood
 
 <!-- QUOTE_END -->
 
