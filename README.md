@@ -241,9 +241,9 @@ Exploring:
 
 <!-- QUOTE_START -->
 
-> "In the middle of all the ordinary--something extraordinary shows up."
+> "Soon, when all is well, you're going to look back on this period of your life and be so glad that you never gave up."
 
-> — KariAnne Wood
+> — Brittany Burgunder
 
 <!-- QUOTE_END -->
 
