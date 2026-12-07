@@ -241,9 +241,9 @@ Exploring:
 
 <!-- QUOTE_START -->
 
-> "Soon, when all is well, you're going to look back on this period of your life and be so glad that you never gave up."
+> "Just becauseyou feel lostdoesn't meanthat you are.Sometimes youjust have to relax,breathe deep,and trust the pathyou're on."
 
-> — Brittany Burgunder
+> — Lalah Delia
 
 <!-- QUOTE_END -->
 
