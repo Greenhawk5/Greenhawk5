@@ -241,9 +241,9 @@ Exploring:
 
 <!-- QUOTE_START -->
 
-> "Focus on living your life, and let the opinions of others be what they are."
+> "You can blow out a candle, but you cannot blow out a star."
 
-> — Dancolin Flamiano
+> — Matshona Dhliwayo
 
 <!-- QUOTE_END -->
 
