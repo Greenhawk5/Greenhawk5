@@ -241,7 +241,7 @@ Exploring:
 
 <!-- QUOTE_START -->
 
-> "You can blow out a candle, but you cannot blow out a star."
+> "You are not honored for the fruit you pick, but for the trees you plant."
 
 > — Matshona Dhliwayo
 
