@@ -241,9 +241,9 @@ Exploring:
 
 <!-- QUOTE_START -->
 
-> "You are not honored for the fruit you pick, but for the trees you plant."
+> "The penalty for procrastination is the loss of hopes and dreams."
 
-> — Matshona Dhliwayo
+> — Tai Lopez
 
 <!-- QUOTE_END -->
 
