@@ -241,9 +241,9 @@ Exploring:
 
 <!-- QUOTE_START -->
 
-> "Charity is certainly greater than any rule. Moreover, all rules must lead to charity."
+> "Peace gives you the world, laughter gives you the sky, joy gives you the world, and love gives you the universe."
 
-> — St. Vincent de Paul
+> — Matshona Dhliwayo
 
 <!-- QUOTE_END -->
 
