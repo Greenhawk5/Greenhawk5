@@ -241,9 +241,9 @@ Exploring:
 
 <!-- QUOTE_START -->
 
-> "Peace gives you the world, laughter gives you the sky, joy gives you the world, and love gives you the universe."
+> "Satan can't steal your joy unless you let him."
 
-> — Matshona Dhliwayo
+> — Sarah Beth Lindberg
 
 <!-- QUOTE_END -->
 
