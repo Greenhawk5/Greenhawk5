@@ -241,9 +241,9 @@ Exploring:
 
 <!-- QUOTE_START -->
 
-> "Satan can't steal your joy unless you let him."
+> "Life's a wondrous journey, don't take it for granted."
 
-> — Sarah Beth Lindberg
+> — Joseph C. Reyes
 
 <!-- QUOTE_END -->
 
