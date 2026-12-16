@@ -241,9 +241,9 @@ Exploring:
 
 <!-- QUOTE_START -->
 
-> "Life's a wondrous journey, don't take it for granted."
+> "Build roads never seen before. Build bridges never existed before. Build a society never lived before. It is all in your hands now."
 
-> — Joseph C. Reyes
+> — Abhijit Naskar
 
 <!-- QUOTE_END -->
 
