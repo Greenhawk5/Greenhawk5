@@ -241,9 +241,9 @@ Exploring:
 
 <!-- QUOTE_START -->
 
-> "They say copying is a form of flattery, I say it's lack of originality."
+> "Anythings possible if you've got enough nerve!!!"
 
-> — Elizabeth Blade
+> — J.K. Rowling
 
 <!-- QUOTE_END -->
 
