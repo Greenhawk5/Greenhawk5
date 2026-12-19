@@ -241,9 +241,9 @@ Exploring:
 
 <!-- QUOTE_START -->
 
-> "Anythings possible if you've got enough nerve!!!"
+> "Rain is just God weeping for Earth’s troubles."
 
-> — J.K. Rowling
+> — Matshona Dhliwayo
 
 <!-- QUOTE_END -->
 
