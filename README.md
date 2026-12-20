@@ -241,7 +241,7 @@ Exploring:
 
 <!-- QUOTE_START -->
 
-> "Rain is just God weeping for Earth’s troubles."
+> "When you look at a rose try to focus on its beauty, not its thorns."
 
 > — Matshona Dhliwayo
 
