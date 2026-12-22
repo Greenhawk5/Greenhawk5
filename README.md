@@ -241,9 +241,9 @@ Exploring:
 
 <!-- QUOTE_START -->
 
-> "If you wanna capture me,capture me wretched,that's the real me.My brokennessis my beauty.My smile isa brief facade."
+> "The real happiness is self-contentment."
 
-> — Apoorva Prajapati
+> — Napz Cherub Pellazo
 
 <!-- QUOTE_END -->
 
