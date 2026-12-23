@@ -241,9 +241,9 @@ Exploring:
 
 <!-- QUOTE_START -->
 
-> "The real happiness is self-contentment."
+> "We always wanna fight about what we think are our differences, but really we are fighting contrasts of the same."
 
-> — Napz Cherub Pellazo
+> — Allura Eshmun
 
 <!-- QUOTE_END -->
 
