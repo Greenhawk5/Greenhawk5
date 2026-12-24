@@ -241,9 +241,9 @@ Exploring:
 
 <!-- QUOTE_START -->
 
-> "We always wanna fight about what we think are our differences, but really we are fighting contrasts of the same."
+> "The inability to see air does not prevent us from breathing. Being unable to see God should not prevent us from believing."
 
-> — Allura Eshmun
+> — Maisie A. Smikle
 
 <!-- QUOTE_END -->
 
