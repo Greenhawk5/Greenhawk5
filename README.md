@@ -241,9 +241,9 @@ Exploring:
 
 <!-- QUOTE_START -->
 
-> "The inability to see air does not prevent us from breathing. Being unable to see God should not prevent us from believing."
+> "Never lose hope, for all the interweaved strings will soon straighten out."
 
-> — Maisie A. Smikle
+> — Aditi Dufare
 
 <!-- QUOTE_END -->
 
