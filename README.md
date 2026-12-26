@@ -241,9 +241,9 @@ Exploring:
 
 <!-- QUOTE_START -->
 
-> "Never lose hope, for all the interweaved strings will soon straighten out."
+> "If you persist, you will prevail."
 
-> — Aditi Dufare
+> — Lailah Gifty Akita
 
 <!-- QUOTE_END -->
 
