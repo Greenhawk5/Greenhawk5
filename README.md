@@ -241,9 +241,9 @@ Exploring:
 
 <!-- QUOTE_START -->
 
-> "If you persist, you will prevail."
+> "Frequently in life, you have to take irrelevant paths in order to reach the correct destination."
 
-> — Lailah Gifty Akita
+> — Aditi Dufare
 
 <!-- QUOTE_END -->
 
