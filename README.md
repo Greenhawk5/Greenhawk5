@@ -241,9 +241,9 @@ Exploring:
 
 <!-- QUOTE_START -->
 
-> "Frequently in life, you have to take irrelevant paths in order to reach the correct destination."
+> "Too much time is wasted listening to the noise of the mind - and too little is spent living from the love and power of the heart."
 
-> — Aditi Dufare
+> — Rasheed Ogunlaru
 
 <!-- QUOTE_END -->
 
