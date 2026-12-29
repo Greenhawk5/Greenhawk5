@@ -241,9 +241,9 @@ Exploring:
 
 <!-- QUOTE_START -->
 
-> "Too much time is wasted listening to the noise of the mind - and too little is spent living from the love and power of the heart."
+> "Wisdom is a great prophet, faith is a great warrior, knowledge is a great sage, and virtue is a great priest."
 
-> — Rasheed Ogunlaru
+> — Matshona Dhliwayo
 
 <!-- QUOTE_END -->
 
