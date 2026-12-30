@@ -241,9 +241,9 @@ Exploring:
 
 <!-- QUOTE_START -->
 
-> "Wisdom is a great prophet, faith is a great warrior, knowledge is a great sage, and virtue is a great priest."
+> "Be the person you needed when you needed help."
 
-> — Matshona Dhliwayo
+> — Rain Cooper
 
 <!-- QUOTE_END -->
 
