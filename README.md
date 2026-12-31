@@ -241,9 +241,9 @@ Exploring:
 
 <!-- QUOTE_START -->
 
-> "Be the person you needed when you needed help."
+> "How inspiringly beautiful it is to bloom inspite of life’s storms."
 
-> — Rain Cooper
+> — Latika Teotia
 
 <!-- QUOTE_END -->
 
