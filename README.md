@@ -241,9 +241,9 @@ Exploring:
 
 <!-- QUOTE_START -->
 
-> "How inspiringly beautiful it is to bloom inspite of life’s storms."
+> "Being deeply loved by someone gives you strength, while loving someone deeply gives you courage."
 
-> — Latika Teotia
+> — Lao Tzu
 
 <!-- QUOTE_END -->
 
