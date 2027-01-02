@@ -241,9 +241,9 @@ Exploring:
 
 <!-- QUOTE_START -->
 
-> "Being deeply loved by someone gives you strength, while loving someone deeply gives you courage."
+> "Look after my heart - I've left it with you."
 
-> — Lao Tzu
+> — Stephenie Meyer
 
 <!-- QUOTE_END -->
 
